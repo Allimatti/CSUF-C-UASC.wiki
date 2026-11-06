@@ -1,0 +1,3 @@
+- Ideally we would not use a superloop because some components could take longer to send data back than others, and update signals would therefore be skipped.
+- Dr. Faller suggested using either interrupts or parallel processing/threading.
+- We could use a hybrid setup where we implement components that are not time sensitive in the superloop, and time-sensitive ones with the other alternatives.
