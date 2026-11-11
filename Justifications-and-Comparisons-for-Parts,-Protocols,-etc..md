@@ -5,7 +5,6 @@
 # Parts List
 
 - x2 Ultrasonic sensors:
-* One on the front of the drone, one spare
-* Ameen already has one, Mark also has one; we could see about borrowing the other four from CS404 before buying them.
+* One on the front of the drone, one spare; Ameen already has one, Mark also has one
 - M.2 HAT adapter
 * Will need to connect to the PCI-E port so we that can connect the BrainChip to the Raspberry Pi.
